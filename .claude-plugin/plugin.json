@@ -1,0 +1,7 @@
+{
+  "name": "senyaak-skills",
+  "description": "game-feel, ui-testing and spec-writing Agent Skills.",
+  "author": { "name": "Senyaak" },
+  "homepage": "https://github.com/senyaak/claude-skills",
+  "repository": "https://github.com/senyaak/claude-skills"
+}
