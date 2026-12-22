@@ -6,7 +6,7 @@
     {
       "name": "senyaak-skills",
       "source": "./",
-      "description": "game-feel (juice + genre know-how with Phaser 4 code), ui-testing (no sleeps: milestones, loading/ready/error states, workers, virtual clock for games), spec-writing (numbered MUST/WHEN-THEN behaviour specs with the owner), failures-pass (no catch swallows an error, with a CI guard).",
+      "description": "game-feel (juice + genre know-how with Phaser 4 code), ui-testing (no sleeps: milestones, loading/ready/error states, workers, virtual clock for games), spec-writing (numbered MUST/WHEN-THEN behaviour specs with the owner), failures-pass (no catch swallows an error, with a CI guard), work (one session, one pull request, marked for its cost; with a hook).",
       "category": "development",
       "tags": ["skills", "gamedev", "testing", "specs", "phaser"]
     }

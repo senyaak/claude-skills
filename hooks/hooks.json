@@ -1,0 +1,32 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Skill|Edit|Write|NotebookEdit",
+        "hooks": [
+          { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/work-mark.mjs", "${CLAUDE_PLUGIN_DATA}"], "timeout": 10 }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "if": "Bash(gh pr *)", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/work-mark.mjs", "${CLAUDE_PLUGIN_DATA}"], "timeout": 10 }
+        ]
+      },
+      {
+        "matcher": "PowerShell",
+        "hooks": [
+          { "type": "command", "if": "PowerShell(gh pr *)", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/work-mark.mjs", "${CLAUDE_PLUGIN_DATA}"], "timeout": 10 }
+        ]
+      }
+    ],
+    "UserPromptExpansion": [
+      {
+        "matcher": "senyaak-skills:work",
+        "hooks": [
+          { "type": "command", "command": "node", "args": ["${CLAUDE_PLUGIN_ROOT}/hooks/work-mark.mjs", "${CLAUDE_PLUGIN_DATA}"], "timeout": 10 }
+        ]
+      }
+    ]
+  }
+}
