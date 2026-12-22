@@ -1,12 +1,12 @@
 {
   "name": "senyaak-skills",
-  "description": "Senyaak's Agent Skills for Claude Code: game feel and game design, UI/e2e testing without waiting, behaviour specs.",
+  "description": "Senyaak's Agent Skills for Claude Code: game feel and game design, UI/e2e testing without waiting, behaviour specs, no swallowed errors.",
   "owner": { "name": "Senyaak" },
   "plugins": [
     {
       "name": "senyaak-skills",
       "source": "./",
-      "description": "game-feel (juice + genre know-how with Phaser 4 code), ui-testing (no sleeps: milestones, loading/ready/error states, workers, virtual clock for games), spec-writing (numbered MUST/WHEN-THEN behaviour specs with the owner).",
+      "description": "game-feel (juice + genre know-how with Phaser 4 code), ui-testing (no sleeps: milestones, loading/ready/error states, workers, virtual clock for games), spec-writing (numbered MUST/WHEN-THEN behaviour specs with the owner), failures-pass (no catch swallows an error, with a CI guard).",
       "category": "development",
       "tags": ["skills", "gamedev", "testing", "specs", "phaser"]
     }
